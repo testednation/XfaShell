@@ -1,0 +1,10 @@
+[package]
+name = "xfa_shell_extension"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+name = "XfaShellExtension"
+crate-type = ["cdylib"]
+
+[dependencies]
