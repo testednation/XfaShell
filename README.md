@@ -76,3 +76,13 @@ XfaShell/
   - Implements: `IPreviewHandler`, `IOleWindow`, `IPreviewHandlerVisuals`, `IInitializeWithFile`, `IInitializeWithStream`.
   - AppID: `{6d2b5079-2f0b-48dd-ab7f-97051e90b373}` (`prevhost.exe`).
 - **Context Menu**: Right-click any `.pdf` -> `"View XFA PDF"`.
+
+<!-- latest-release:start -->
+## Latest release: 1.1
+
+Released 2026-12-16. [Release notes](https://gitlab.com/ibay770/xfashell/-/releases/1.1)
+
+Downloads:
+- [XfaShellSetup.zip](https://gitlab.com/api/v4/projects/90404544/packages/generic/xfashell/1.1/XfaShellSetup.zip)
+
+<!-- latest-release:end -->
