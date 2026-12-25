@@ -1,3 +1,5 @@
+<p align="left"><img src="assets/icon.png" width="96" alt="XfaShell icon"></p>
+
 # XFA PDF Thumbnail, Preview Handler & Context Menu Viewer
 
 A complete, high-performance Windows Shell Extension and Interactive Viewer for Adobe LiveCycle dynamic and static **XFA PDFs** (as well as standard PDFs).
@@ -86,3 +88,5 @@ Downloads:
 - [XfaShellSetup.zip](https://gitlab.com/api/v4/projects/90404544/packages/generic/xfashell/1.1/XfaShellSetup.zip)
 
 <!-- latest-release:end -->
+
+**Mirrors:** [GitHub](https://github.com/testednation/XfaShell) · [GitLab](https://gitlab.com/ibay770/xfashell) · [GitFlic](https://gitflic.ru/project/ibay770/xfashell)
